@@ -1,0 +1,10 @@
+[package]
+name = "eva_node"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+futures = "0.3"
+notify = "6.1.1"
+libp2p = { version = "0.51", features = ["tokio", "tcp", "noise", "yamux", "mdns", "floodsub", "macros"] }
